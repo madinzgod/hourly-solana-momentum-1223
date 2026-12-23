@@ -23,7 +23,7 @@ const REBAL_H = 12; // hours between rotations (6h churned: dev -1136, fees $112
 const TOP_N = 4; // symbols held after a rotation (top4 beat top3 on dev slices and the mirrored window)
 const TARGET_W = 0.25; // weight per held symbol (the cap is 25%)
 const DEF_N = 2; // defensive picks when the median momentum is < 0
-const DEF_W = 0.15; // defensive weight per pick (0 = sit in cash)
+const DEF_W = 0; // defensive weight per pick: 0 = sit in cash while median momentum < 0 (beat 0.15 on slices)
 const MIN_TRADE_USD = 20; // skip dust rebalances; fees are 10bps + slip
 const MAX_SLIP_BPS = 300;
 
