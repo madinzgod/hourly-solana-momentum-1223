@@ -19,7 +19,7 @@
 import { runBars, type OrderInput } from './vendor/makefun-bars.ts';
 
 const MOM_H = 12; // momentum lookback, hours
-const REBAL_H = 6; // hours between rotations
+const REBAL_H = 12; // hours between rotations (6h churned: dev -1136, fees $112)
 const TOP_N = 3; // symbols held after a rotation
 const TARGET_W = 0.25; // weight per held symbol (the cap is 25%)
 const DEF_N = 2; // defensive picks when the median momentum is < 0
